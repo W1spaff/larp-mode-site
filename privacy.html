@@ -1,11 +1,12 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy Policy – Larp Mode</title><link rel="stylesheet" href="style.css"></head><body><nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
 <h1>Privacy Policy</h1>
-<p class="muted">Last updated: December 5, 2026</p>
+<p class="muted">Last updated: December 10, 2026</p>
 <p>Larp Mode ("the app") is a personal tool that publishes original short videos to its owner's own social media accounts. This policy explains what data the app handles.</p>
 <h2>What data the app uses</h2>
 <ul>
-<li><b>Account authorization.</b> When the owner connects a YouTube, TikTok or Instagram account, the platform gives the app an access token. The app stores it only on the owner's own computer and uses it only to upload videos and read the view counts of those videos.</li>
-<li><b>Public trend data.</b> The app reads public information about popular videos (titles, view counts, lengths) to choose topics. It does not collect personal data about the people who made or watched those videos.</li>
+<li><b>Account authorization.</b> When the owner connects their YouTube channel, Google gives the app an OAuth access token with the <code>youtube.upload</code> scope only. The token is stored only on the owner's own computer and is used only to upload the owner's own videos to the owner's own channel (YouTube Data API <code>videos.insert</code>).</li>
+<li><b>No YouTube user data is read.</b> The app does not read, store, analyze or share any YouTube data about channels, videos, comments or viewers.</li>
+<li><b>TikTok and Instagram.</b> The app may save the owner's videos as drafts to the owner's own TikTok or Instagram account using the access the owner granted.</li>
 </ul>
 <h2>What the app does not do</h2>
 <ul>
@@ -14,9 +15,10 @@
 <li>It does not access any account other than the owner's own.</li>
 </ul>
 <h2>YouTube API Services</h2>
-<p>The app uses YouTube API Services. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google's handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">Google security settings</a>.</p>
+<p>The app uses YouTube API Services. By using it you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> (http://www.google.com/policies/privacy).</p>
+<p>You can revoke the app's access to your Google account at any time on the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a> (https://security.google.com/settings/security/permissions).</p>
 <h2>TikTok and Instagram</h2>
 <p>Data handled by those platforms is covered by the <a href="https://www.tiktok.com/legal/privacy-policy">TikTok Privacy Policy</a> and the <a href="https://privacycenter.instagram.com/policy">Instagram Privacy Policy</a>. Access can be revoked at any time in each platform's account settings.</p>
 <h2>Deleting data</h2>
-<p>Revoking access in the platform settings, or deleting the app from the owner's computer, removes all tokens. Email the contact below to ask about any data.</p>
+<p>The app keeps only the OAuth token, on the owner's computer. Revoking access at the link above makes the token useless; deleting the app's token file removes it completely. The app stores no other YouTube data, so nothing else needs to be deleted. To ask about or request deletion of any data, email the contact below; requests are handled within 7 days.</p>
 <footer>Contact: <a href="mailto:larpmethodlive@gmail.com">larpmethodlive@gmail.com</a></footer></body></html>
